@@ -1,0 +1,20 @@
+# STM32CubeIDE build outputs
+Debug/
+Release/
+**/Debug/
+**/Release/
+*.elf
+*.hex
+*.bin
+*.map
+*.list
+*.o
+*.d
+*.su
+
+# Local Eclipse/STM32CubeIDE state
+.settings/
+*.launch
+
+# Debug server logs
+st-link_gdbserver_log.txt
